@@ -37,3 +37,20 @@ FlexComm is the spiritual successor to DTStacks, a research-grade MQTT framework
 📄 DOI: 10.1016/j.procir.2024.10.165
 
 It has since grown to support a wider range of protocols and use cases across XR, robotics, and smart manufacturing.## # ### 
+
+
+## 🔗 Where to Get FlexComm
+
+FlexComm is available on the Unity Asset Store:🌐 [www.eagle-creative.com/flexcomm](https://www.eagle-creative.com/flexcomm)
+
+For enterprise or academic licensing inquiries, please contact:✉️ info@eagle-creative.com
+
+## 🧪 Related: FlexComm-Lab
+
+For standalone testing tools, mock servers, and experimental modules, visit the companion repository:🔬 [FlexComm-Lab on GitHub](https://github.com/Eagle-Creative/FlexComm-Lab)
+
+FlexComm-Lab includes:
+
+Server scripts for remote TCP, UDP, REST, WebSocket, Serial servers
+ROS tools
+Experimental functionality which are not part of the official Asset Store Package in Unity.
