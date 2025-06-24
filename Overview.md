@@ -24,11 +24,11 @@ Serial / COM
 
 🔜 WebRTC (planned)
 
-✅ Dynamic Routing & FilteringFlexClient handles message routing internally, using the target field or metadata for client-specific logic and filtering.
+✅ Dynamic Routing & Filtering: FlexClient handles message routing internally, using the target field or metadata for client-specific logic and filtering.
 
-✅ Streaming & File TransferStream webcam feeds, RenderTextures, or files over supported protocols using handlers like StreamHandler and FlexFileTransferHandler.
+✅ Streaming & File Transfer: Stream webcam feeds, RenderTextures, or files over supported protocols using handlers like StreamHandler and FlexFileTransferHandler.
 
-✅ Modular & ExtensibleAdd your own protocols, handlers, and routing logic. FlexComm is designed to scale with your architecture.
+✅ Modular & Extensible: Add your own protocols, handlers, and routing logic. FlexComm is designed to scale with your architecture.
 
 ## 🧠 Academic Roots
 
