@@ -4,13 +4,13 @@ FlexComm is a modular, protocol-agnostic communication framework for Unity, desi
 
 ## ✨ Key Features
 
-✅ Protocol-Agnostic DesignSend and receive data without worrying about the underlying transport. Switch protocols at runtime with no code changes to your logic.
+✅ Protocol-Agnostic Design: Send and receive data without worrying about the underlying transport. Switch protocols at runtime with no code changes to your logic.
 
-✅ Unified Message StructureFlexComm uses a central FlexMessage format to handle text, JSON, binary, and file data in a consistent and extensible way.
+✅ Unified Message Structure: FlexComm uses a central FlexMessage format to handle text, JSON, binary, and file data in a consistent and extensible way.
 
-✅ Cross-Platform SupportWorks across Windows, UWP, WebGL, Android, and iOS (with limitations). Each protocol is implemented with platform compatibility in mind.
+✅ Cross-Platform Support: Works across Windows, UWP, WebGL, Android, and iOS (with limitations). Each protocol is implemented with platform compatibility in mind.
 
-✅ Built-In Protocol SupportIncludes out-of-the-box support for:
+✅ Built-In Protocol Support: Includes out-of-the-box support for:
 
 MQTT
 
