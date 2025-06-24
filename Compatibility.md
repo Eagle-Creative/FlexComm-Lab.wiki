@@ -6,15 +6,21 @@ FlexComm is designed to work across a wide range of Unity platforms and runtime 
 
 ## ✅ Supported Platforms
 
-| Platform       | Supported Protocols                            | Notes                                             |
-|----------------|--------------------------------------------------|---------------------------------------------------|
-| **Windows**     | MQTT, TCP, UDP, REST, WebSocket, Serial         | Full support                                      |
-| **macOS/Linux** | MQTT, TCP, UDP, REST, WebSocket                 | Serial limited by .NET API support                |
-| **UWP**         | MQTT, TCP, UDP, REST, WebSocket, Serial         | Serial uses UWP APIs (via `Windows.Devices.Serial`) |
-| **Android/iOS** | MQTT, TCP, UDP, REST, WebSocket                 | Serial not available; platform-dependent limits   |
-| **WebGL**       | MQTT, TCP, UDP, WebSocket, REST                 | TCP/UDP emulated via WebSocket fallback           |
+| Platform       | MQTT | TCP | UDP | REST | WebSocket | Serial | Notes |
+|----------------|:----:|:---:|:---:|:----:|:---------:|:------:|-------|
+| **Windows**     | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Full support |
+| **macOS/Linux** | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | Serial limited by .NET API support |
+| **UWP**         | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Serial uses UWP APIs (`Windows.Devices.Serial`) |
+| **Android/iOS** | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | Serial not available; platform-dependent limits |
+| **WebGL**       | ✅ | ⚠️ | ⚠️ | ✅ | ✅ | ❌ | TCP/UDP emulated via WebSocket fallback |
+
+Legend:
+- ✅ = Fully Supported
+- ❌ = Not Supported
+- ⚠️ = Emulated or requires fallback/workaround
 
 ---
+
 
 ## ⚙️ .NET Compatibility Notes
 
